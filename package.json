@@ -1,0 +1,37 @@
+{
+  "name": "sesiones-escritorio",
+  "productName": "Sesiones de Claude",
+  "version": "1.2.0",
+  "description": "Panel de escritorio con las sesiones de Claude Code y un gato por estado",
+  "author": "Adrian Rocafull",
+  "private": true,
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win nsis"
+  },
+  "build": {
+    "appId": "dev.rocafull.sesiones",
+    "files": [
+      "src/**/*"
+    ],
+    "electronLanguages": [
+      "es",
+      "en-US"
+    ],
+    "win": {
+      "icon": "src/assets/icon.ico",
+      "target": "nsis"
+    },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false,
+      "artifactName": "Sesiones-de-Claude-Setup-${version}.exe"
+    }
+  },
+  "devDependencies": {
+    "@fontsource/poppins": "^5.3.1",
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0"
+  }
+}
