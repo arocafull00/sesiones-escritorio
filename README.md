@@ -17,7 +17,13 @@ Panel de escritorio para Windows que muestra de un vistazo tus chats de Claude C
 
 ## Instalación
 
-Necesitas Windows, [Node.js](https://nodejs.org) y la app de escritorio de Claude.
+Necesitas Windows y la app de escritorio de Claude.
+
+Descarga el instalador de la [última versión](https://github.com/arocafull00/sesiones-escritorio/releases/latest) y ábrelo. No está firmado, así que Windows puede mostrar un aviso.
+
+## Desarrollo
+
+Con [Node.js](https://nodejs.org) instalado:
 
 ```powershell
 git clone https://github.com/arocafull00/sesiones-escritorio.git
@@ -26,7 +32,7 @@ npm install
 npm run dist
 ```
 
-El instalador queda en `dist`. No está firmado, así que Windows puede mostrar un aviso al abrirlo. Para probarlo sin instalar, usa `npm start`.
+El instalador queda en `dist`. Para probarlo sin instalar, usa `npm start`.
 
 ## Privacidad
 
